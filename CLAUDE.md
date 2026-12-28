@@ -76,7 +76,7 @@ aemflow/
 │   ├── components/      # Component tests
 │   ├── utils/           # Utility tests
 │   └── e2e/             # Playwright E2E tests
-└── ui.frontend/         # Submodule for AEM clientlib integration
+└── ui.frontend/         # Tracked frontend source for AEM clientlib integration
 ```
 
 ## Key Files
@@ -118,18 +118,7 @@ setNotificationHandler((message, options) => {
 
 ## Git Workflow
 
-The repository uses a submodule (`ui.frontend`) for AEM clientlib integration. When committing:
-
-```bash
-# Commit changes in main repo
-git add . && git commit -m "message"
-
-# If ui.frontend has changes, commit there first
-cd ui.frontend
-git add . && git commit -m "message"
-cd ..
-git add ui.frontend && git commit -m "Update ui.frontend submodule"
-```
+The repository tracks `ui.frontend/` directly. Commit frontend changes in the parent repository. Keep generated dependencies, local Node binaries and build output out of Git.
 
 ## Recent Changes (v2.1)
 

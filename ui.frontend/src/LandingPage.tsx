@@ -10,8 +10,8 @@ const FEATURES = [
   },
   {
     icon: '⚡',
-    title: 'Export to AEM',
-    description: 'Generate ready-to-deploy workflow models.'
+    title: 'XML Preview',
+    description: 'Preview workflow steps in XML.'
   },
   {
     icon: '📦',
@@ -51,15 +51,15 @@ export default function LandingPage() {
               
               <p className="landing-subtitle">
                 Create Adobe Experience Manager workflows in minutes—not hours. 
-                Design visually, export ready-to-deploy XML. No more manual XML editing.
+                Design visually and preview your steps in XML.
               </p>
               
               <div className="landing-cta">
                 <button onClick={() => setShowDemo(true)} className="landing-cta-primary">
                   Try the Demo →
                 </button>
-                <a href="#features" className="landing-cta-secondary">
-                  Learn More
+                <a href="/rockstar" className="landing-cta-secondary">
+                  Try the Rockstar rehearsal
                 </a>
               </div>
 
@@ -69,8 +69,8 @@ export default function LandingPage() {
                   <span className="stat-label">vs 2-4 hours</span>
                 </div>
                 <div className="stat">
-                  <span className="stat-value">100%</span>
-                  <span className="stat-label">XML Compatible</span>
+                  <span className="stat-value">2</span>
+                  <span className="stat-label">Approval paths</span>
                 </div>
                 <div className="stat">
                   <span className="stat-value">0</span>

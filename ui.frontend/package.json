@@ -6,6 +6,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "build:rockstar": "node build-rehearsal.mjs",
+    "test:rockstar": "npm run build:rockstar && playwright test --config playwright.rockstar.config.ts",
     "build": "vite build",
     "preview": "vite preview",
     "lint": "eslint . --ext .js,.jsx,.ts,.tsx",

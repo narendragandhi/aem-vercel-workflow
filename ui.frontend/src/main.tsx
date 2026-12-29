@@ -1,3 +1,4 @@
+import Rehearsal from './rockstar/Rehearsal';
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import LandingPage from './LandingPage';
@@ -12,6 +13,6 @@ console.log('AEMFlow app loaded!');
 
 ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
-    <LandingPage />
+    {window.location.pathname === '/rockstar' ? <Rehearsal /> : <LandingPage />}
   </React.StrictMode>,
 );

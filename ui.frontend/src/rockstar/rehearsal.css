@@ -1,0 +1,417 @@
+.rehearsal {
+  min-height: 100vh;
+  background: #f4f5f8;
+  color: #151e33;
+  font:
+    15px/1.45 -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    sans-serif;
+}
+.rehearsal header,
+.rehearsal a,
+.rehearsal button,
+.rehearsal .titleline,
+.maphead,
+.maphead span,
+.checkrow,
+.trail,
+.trail span,
+.controls strong {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.rehearsal header {
+  background: white;
+  padding: 15px 5%;
+  border-bottom: 1px solid #dce0e7;
+  color: #60697f;
+}
+.rehearsal a {
+  font-weight: 800;
+  font-size: 20px;
+  color: #1e3158;
+  text-decoration: none;
+  margin-right: 15px;
+}
+.rehearsal a svg {
+  color: #5243dc;
+}
+.rehearsal button {
+  font-size: 14px;
+  font-weight: 600;
+  justify-content: center;
+  background: white;
+  border: 1px solid #cdd3df;
+  color: #233453;
+  padding: 11px 15px;
+}
+.rehearsal header button {
+  margin-left: auto;
+}
+.rehearsal button:focus-visible {
+  outline: 3px solid #928af8;
+  outline-offset: 3px;
+}
+.rehearsal .studio {
+  max-width: 1440px;
+  margin: auto;
+  padding: clamp(22px, 4vh, 54px) 5%;
+}
+.rehearsal .eyebrow {
+  font:
+    700 11px/1.4 ui-monospace,
+    monospace;
+  letter-spacing: 1.5px;
+  color: #6049d0;
+}
+.rehearsal h1 {
+  font-size: clamp(27px, 3vw, 44px);
+  font-weight: 750;
+  letter-spacing: -1.5px;
+  line-height: 1.2;
+  margin: 8px 0;
+}
+.rehearsal p,
+.rehearsal small {
+  color: #5a6479;
+  margin: 0;
+}
+.rehearsal .titleline,
+.maphead,
+.checkrow {
+  justify-content: space-between;
+}
+.titleline span {
+  font-size: 13px;
+  color: #4f5b74;
+  background: #e5e9f0;
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+.workbench {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 325px;
+  gap: 18px;
+  margin-top: 24px;
+}
+.rehearsal aside,
+.rehearsal .map {
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px #20284208;
+}
+.rehearsal .map {
+  background: #101b32;
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+.maphead,
+.trail {
+  font-size: 13px;
+  padding: 18px 24px;
+  color: #bfcee8;
+}
+.maphead span:first-child {
+  color: white;
+  font-weight: 600;
+  font-size: 15px;
+}
+.graph {
+  position: relative;
+  flex: 1;
+  min-height: 390px;
+  background: radial-gradient(#344561 1px, transparent 1px) center/18px 18px;
+  border-block: 1px solid #344563;
+}
+.graph > svg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+.graph path {
+  stroke: #a6b5d4;
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+  fill: none;
+}
+.graph path.used {
+  stroke: #60e0c3;
+  stroke-width: 3;
+}
+.graph path.gap {
+  stroke: #ffa16c;
+  stroke-dasharray: 6 5;
+}
+.graph .station,
+.graph > span,
+.graph .gapfix {
+  position: absolute;
+  transform: translate(-50%, -50%);
+}
+.station {
+  height: 24%;
+  width: 23%;
+  background: #20314f;
+  border: 1px solid #526785;
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  border-radius: 13px;
+  line-height: 1.5;
+  font-size: clamp(12px, 1.2vw, 17px);
+}
+.station svg {
+  color: #bac9f8;
+  margin-bottom: 4px;
+}
+.rehearsal .station small {
+  color: #b3c5dd;
+}
+.station.visited {
+  border-color: #62d7c0;
+}
+.station.active {
+  background: #4338ad;
+  border-color: #bebaff;
+  box-shadow: 0 0 0 5px #9c8aff30;
+}
+.station.active svg,
+.station.active small {
+  color: white;
+}
+.graph > span {
+  line-height: 1.2;
+  font-size: 13px;
+  background: #101b32;
+  padding: 3px;
+  white-space: nowrap;
+  color: #d0d9e9;
+}
+.graph .send,
+.graph .approve {
+  top: 32%;
+  left: 33%;
+  font-size: 24px;
+  line-height: 12px;
+  padding: 0;
+}
+.graph .approve {
+  left: 67%;
+}
+.graph .return {
+  left: 61%;
+  top: 55%;
+}
+.graph .reject,
+.graph .gapfix {
+  left: 39%;
+  top: 55%;
+}
+.rehearsal .graph .gapfix {
+  background: #ffbd8e;
+  color: #54240c;
+  border-color: #ffe0ba;
+  font-size: 13px;
+}
+.trail {
+  flex-wrap: wrap;
+  max-height: 110px;
+  overflow: auto;
+}
+.trail b {
+  color: #73e1ca;
+  margin-right: 10px;
+}
+.rehearsal aside {
+  padding: 23px;
+  background: white;
+  border: 1px solid #dce0ea;
+  display: flex;
+  flex-direction: column;
+}
+.problem,
+.success {
+  display: flex;
+  gap: 10px;
+  padding: 14px 12px;
+  border-radius: 10px;
+  margin: 12px 0 24px;
+  background: #fff0e3;
+  color: #983f0c;
+}
+.success {
+  background: #e1f7ef;
+  color: #07634a;
+}
+.problem svg,
+.success svg {
+  width: 20px;
+  flex-shrink: 0;
+}
+.rehearsal aside p {
+  font-size: 14px;
+  margin-top: 5px;
+}
+.checkrow {
+  font-size: 14px;
+  border-bottom: 1px solid #ebedf2;
+  padding: 12px 0;
+}
+.checkrow b {
+  font-size: 12px;
+  color: #4c527d;
+}
+.rehearsal .controls {
+  display: grid;
+  gap: 9px;
+  margin: 18px 0;
+  min-height: 115px;
+  align-content: start;
+}
+.rehearsal .controls button {
+  justify-content: space-between;
+}
+.rehearsal .controls button:hover {
+  border-color: #5746d7;
+  color: #5140cd;
+}
+.rehearsal .export {
+  margin-top: auto;
+  background: #5544d6;
+  color: white;
+  border: 0;
+}
+.rehearsal .export:disabled {
+  background: #e5e8ef;
+  color: #636d80;
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+}
+.rehearsal aside small {
+  margin-top: 9px;
+  font-size: 12px;
+}
+@media (max-width: 960px) {
+  .workbench {
+    grid-template-columns: 1fr;
+  }
+  .rehearsal .studio {
+    padding: 20px 3%;
+  }
+  .rehearsal header > span {
+    display: none;
+  }
+}
+@media (max-width: 570px) {
+  .titleline span,
+  .station small {
+    display: none;
+  }
+  .graph .station {
+    width: 28%;
+    font-size: 11px;
+    text-align: center;
+    height: 20%;
+  }
+  .graph .gapfix,
+  .graph .reject {
+    left: 29%;
+  }
+  .graph .return {
+    left: 72%;
+  }
+  .maphead,
+  .trail {
+    padding: 13px;
+  }
+  .graph {
+    min-height: 320px;
+  }
+  .graph > span {
+    font-size: 11px;
+  }
+  .rehearsal .graph .gapfix {
+    font-size: 11px;
+    padding: 10px;
+  }
+  .graph .send,
+  .graph .approve {
+    font-size: 16px;
+  }
+  .maphead span:first-child {
+    font-size: 13px;
+  }
+}
+@media (min-width: 961px) and (max-height: 850px) {
+  .rehearsal header {
+    padding-block: 8px;
+  }
+  .rehearsal .studio {
+    padding-block: 14px;
+  }
+  .rehearsal h1 {
+    font-size: 32px;
+    margin: 3px 0;
+  }
+  .workbench {
+    margin-top: 14px;
+  }
+  .maphead,
+  .trail {
+    padding: 12px 18px;
+  }
+  .graph {
+    min-height: 340px;
+  }
+  .rehearsal aside {
+    padding: 17px;
+  }
+  .problem,
+  .success {
+    margin: 8px 0 16px;
+    padding: 10px;
+  }
+  .rehearsal .controls {
+    margin: 12px 0;
+    min-height: 125px;
+  }
+  .rehearsal button {
+    padding-block: 9px;
+  }
+  .checkrow {
+    padding: 9px 0;
+  }
+}
+
+.graph .return {
+  left: 67%;
+  top: 78%;
+  font-size: 20px;
+  padding: 0;
+  line-height: 12px;
+}
+.graph .final-approval {
+  left: 84%;
+  top: 55%;
+}
+.graph .gapfix,
+.graph .reject {
+  left: 50%;
+  top: 55%;
+}
+@media (max-width: 570px) {
+  .graph .final-approval {
+    font-size: 10px;
+  }
+  .graph .gapfix,
+  .graph .reject {
+    left: 45%;
+  }
+  .graph .return {
+    font-size: 14px;
+  }
+}

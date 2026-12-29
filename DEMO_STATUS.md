@@ -1,3 +1,7 @@
+## Rockstar rehearsal
+
+Open [the standalone rehearsal](rockstar/rehearsal.html) in Chrome or visit /rockstar in the development app. The [presenter guide](rockstar/README.md) covers the missing rejection route, two simulated runs, JSON export and live local Author execution. Both routes completed on version 1.1 using the standalone helper. See the [verification record](rockstar/VERIFY.md).
+
 ## Current Status
 
 - ✅ **Frontend demo runnable** from `ui.frontend/` with `npm run dev`.

@@ -1,0 +1,90 @@
+{
+  "id": "/var/workflow/models/aemflow-rockstar",
+  "title": "AEMFlow Rockstar",
+  "description": "Local approval rehearsal. No activation or replication.",
+  "metaData": {},
+  "variables": [],
+  "nodes": [
+    {
+      "id": "node0",
+      "title": "Submit draft",
+      "type": "START",
+      "metaData": {}
+    },
+    {
+      "id": "node1",
+      "title": "Review copy",
+      "type": "PARTICIPANT",
+      "metaData": {
+        "PARTICIPANT": "admin",
+        "DO_NOTIFY": "false"
+      }
+    },
+    {
+      "id": "node2",
+      "title": "Revise copy",
+      "type": "PARTICIPANT",
+      "metaData": {
+        "PARTICIPANT": "admin",
+        "DO_NOTIFY": "false"
+      }
+    },
+    {
+      "id": "node4",
+      "title": "Final review",
+      "type": "PARTICIPANT",
+      "metaData": {
+        "PARTICIPANT": "admin",
+        "DO_NOTIFY": "false"
+      }
+    },
+    {
+      "id": "node3",
+      "title": "Approved",
+      "type": "END",
+      "metaData": {}
+    }
+  ],
+  "transitions": [
+    {
+      "from": "node0",
+      "to": "node1",
+      "rule": "",
+      "metaData": {
+        "label": "Submit"
+      }
+    },
+    {
+      "from": "node1",
+      "to": "node3",
+      "rule": "",
+      "metaData": {
+        "label": "Approve"
+      }
+    },
+    {
+      "from": "node2",
+      "to": "node4",
+      "rule": "",
+      "metaData": {
+        "label": "Resubmit"
+      }
+    },
+    {
+      "from": "node4",
+      "to": "node3",
+      "rule": "",
+      "metaData": {
+        "label": "Approve"
+      }
+    },
+    {
+      "from": "node1",
+      "to": "node2",
+      "rule": "",
+      "metaData": {
+        "label": "Request changes"
+      }
+    }
+  ]
+}
